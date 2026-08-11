@@ -11,7 +11,7 @@ jobs:
   release-gate-tests:
     runs-on: ubuntu-latest
     steps:
-      - name: TDS identity: 24f2003765@ds.study.iitm.ac.in
+      - name: "TDS identity: 24f2003765@ds.study.iitm.ac.in"
         run: echo "TDS identity 24f2003765@ds.study.iitm.ac.in"
 
       - name: Checkout
